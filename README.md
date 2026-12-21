@@ -1,5 +1,7 @@
 # AgentSkillsPro Homebrew Tap
 
+[![License](https://img.shields.io/github/license/agentskillspro/homebrew-tap)](LICENSE)
+
 Homebrew formulas for the AgentSkillsPro tooling: [Agent Skills](https://platform.claude.com/docs/en/agents-and-tools/agent-skills/overview), tested.
 
 ## Install
@@ -19,3 +21,7 @@ brew install agentskillspro/tap/skillsdbg  # debugger and language server for SK
   switched to tagged release tarballs as each project cuts its first GitHub release.
 - `kungfu` builds with default features; the bundled web-UI embed feature is
   omitted because `web-ui/dist` is not committed to that repository.
+
+## License
+
+The formulae in this repository are [MIT](LICENSE) licensed. Each tool keeps its own license.
