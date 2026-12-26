@@ -6,8 +6,8 @@ class Kungfu < Formula
   sha256 "4064d3d6d6ee03fe5e2925cd21169817a0618eee03542b7b40a840e9161ada61"
   license "MIT"
 
-  # Pinned to main on 2026-12-10. Default features only: the optional web-UI
-  # embed needs web-ui/dist, which is not committed to the repository.
+  # Pinned to main on 2026-12-10. Default features include embedded-ui.
+  # The tarball omits web-ui/dist, so kungfu serves a placeholder at /ui.
   depends_on "rust" => :build
 
   def install

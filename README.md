@@ -19,8 +19,9 @@ brew install agentskillspro/tap/skillsdbg  # debugger and language server for SK
 
 - Formulas currently build from source, pinned to a `main` commit. They will be
   switched to tagged release tarballs as each project cuts its first GitHub release.
-- `kungfu` builds with default features; the bundled web-UI embed feature is
-  omitted because `web-ui/dist` is not committed to that repository.
+- `kungfu` builds with the default features, including `embedded-ui`. The source
+  tarball omits `web-ui/dist`, so the installed binary serves a placeholder
+  at `/ui` instead of the web UI.
 
 ## License
 
